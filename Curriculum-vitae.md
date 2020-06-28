@@ -19,5 +19,9 @@ For this project I wanted to learn more about jQuery, despite people in the busi
 
 Anyway, I was looking into new jquery libraries(?) with jQuery UI being one of them and found the tabs feature, which was exactly what I needed. So I decided to go with it.
 
+## Google charts
+
+Via https://www.w3schools.com/howto/howto_google_charts.asp I decided to incorporate that into my webpage. Docs: https://developers.google.com/chart/interactive/docs/gallery/piechart
+
 ### Templates
 * https://jqueryui.com/tabs/
