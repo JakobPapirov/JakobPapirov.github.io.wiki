@@ -5,9 +5,9 @@ After some back and forth I decided to go with W3css v.4 because I've used it be
 With this project I wanted to convey that I can use existing components well. In order to avoid never finishing the project, I opted not to create the CSS and JS from scratch.
 
 ## Templates 
-Profile: https://www.w3schools.com/w3css/tryw3css_templates_cv.htm
-Timeline: https://www.w3schools.com/howto/howto_css_timeline.asp
-Accordtion: https://www.w3schools.com/w3css/w3css_accordions.asp
+* Profile: https://www.w3schools.com/w3css/tryw3css_templates_cv.htm
+* Timeline: https://www.w3schools.com/howto/howto_css_timeline.asp
+* Accordtion: https://www.w3schools.com/w3css/w3css_accordions.asp
 
 # JS
 
@@ -20,4 +20,4 @@ For this project I wanted to learn more about jQuery, despite people in the busi
 Anyway, I was looking into new jquery libraries(?) with jQuery UI being one of them and found the tabs feature, which was exactly what I needed. So I decided to go with it.
 
 ### Templates
-https://jqueryui.com/tabs/
+* https://jqueryui.com/tabs/
